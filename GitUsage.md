@@ -1,18 +1,54 @@
-# Git 学习
+# git usage  
 
-### [Git 初始化](init.md)
+## Git 学习
 
-### [Git 拉代码](pull.md)
++ [git 信息查看](#git-信息查看)  
++ [git 配置](#git-配置)  
++ [git checkout 切换分支或恢复工作树文件](#git-checkout-切换分支或恢复工作树文件)  
++ [git commit 记录对存储库的更改](#git-commit-记录对存储库的更改)  
++ [git stash](#git-stash)  
++ [git fetch - 从另一个存储库下载对象和引用](#git-fetch---从另一个存储库下载对象和引用)  
++ [git pull - 从另一个存储库或本地分支获取并与之集成](#git-pull---从另一个存储库或本地分支获取并与之集成)  
++ [git push - 更新远程引用以及关联的对象](#git-push---更新远程引用以及关联的对象)  
++ [git remote - 管理一组跟踪的存储库/远程仓库](#git-remote---管理一组跟踪的存储库远程仓库)  
++ [git am - 将修补程序应用于文件和/或索引](#git-am---将修补程序应用于文件和或索引)  
++ [git apply - 将修补程序应用于文件和/或索引](#git-apply---将修补程序应用于文件和或索引)  
++ [git cherry-pick - 应用一些现有提交引入的更改](#git-cherry-pick---应用一些现有提交引入的更改)  
++ [git diff - 显示提交、提交和工作树等之间的更改](#git-diff---显示提交提交和工作树等之间的更改)  
++ [git rebase - 在另一个基本提示之上重新应用提交](#git-rebase---在另一个基本提示之上重新应用提交)  
++ [git reset Git回退命令](#git-reset-git回退命令)  
++ [git revert - 还原一些现有的提交](#git-revert---还原一些现有的提交)  
++ [git format-patch 生成patch](#git-format-patch-生成patch)  
 
-### [Git 提交修改](commit.md)
+## git 信息查看
 
-### [Git 推送代码](push.md)
+1. --version  
+   打印 git 程序源自的 Git 套件版本。
+2. --help  
+   打印概要和最常用命令的列表。如果给出了选项 或，则打印所有可用的命令。如果 Git 命令被命名为此选项，则会显示该命令的手册页
+4. -C <path>
+   运行，就好像 git 是在<path>而不是当前工作目录中启动的一样。当给出多个选项时，将相对于前面的 解释每个后续非绝对选项。如果<path>存在但为空，例如，则当前工作目录保持不变。
 
-### [Git 撤销修改](reset.md)
+## git 配置  
 
-### [Git 同步代码](sync.md)
+1. git config --list  
 
-### [Git 回退代码](back.md)
+### 配置所有本地存储库的用户信息
+
+### 设置要附加到提交事务的名称
+
+`$ git config --global user.name "[name]"`
+
+### 设置要附加到提交事务的电子邮件
+
+`$ git config --global user.email "[email address]"`
+
+### 启用命令行输出的有用着色
+
+`$ git config --global color.ui auto`
+
+### 
+`git config --global core.editor vi`
 
 ## git checkout 切换分支或恢复工作树文件
 
@@ -174,19 +210,9 @@ git revert -n master~5..master~2
 `git format-patch -1 <r1>`   生成单个commit的patch	  
 `git format-patch <r1> `   生成某commit以来的修改patch（不包含该commit） git format-patch --root <r1>   生成从根到r1提交的所有patch
 
-
-
-
-
-
-<br />
-<br />
-<br />
 <br />
 <br />
 
-......    
-[回到主目录](../README.md)   
-......    
-
-
+......  
+[回到顶部](#git-usage )  
+......  
